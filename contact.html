@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Alex Morgan | Front-End Developer</title>
+  <meta name="description" content="Get in touch with Alex Morgan for freelance front-end development, accessibility audits or collaboration. Use the contact form or email directly.">
+  <meta name="author" content="Alex Morgan">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1d4ed8">
+  <link rel="canonical" href="https://www.example.com/contact.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231d4ed8'/%3E%3Ctext x='50' y='68' font-size='56' text-anchor='middle' fill='white' font-family='sans-serif'%3EA%3C/text%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact Alex Morgan | Front-End Developer">
+  <meta property="og:description" content="Get in touch for freelance work or collaboration.">
+  <meta property="og:url" content="https://www.example.com/contact.html">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <p class="logo"><a href="index.html">Alex Morgan</a></p>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <div class="container section">
+      <h1>Contact me</h1>
+      <p class="lead">Have a project in mind or just want to say hello? Fill in the form below and I'll reply within two working days.</p>
+
+      <section aria-labelledby="form-heading">
+        <h2 id="form-heading">Send a message</h2>
+
+        <div id="form-status" role="status" aria-live="polite" tabindex="-1"></div>
+
+        <form id="contact-form" action="#" method="post" novalidate aria-labelledby="form-heading">
+          <p class="note">Fields marked with <span aria-hidden="true">*</span><span class="visually-hidden">an asterisk</span> are required.</p>
+
+          <div class="field">
+            <label for="name">Full name <span aria-hidden="true">*</span></label>
+            <input type="text" id="name" name="name" autocomplete="name" required aria-required="true" aria-describedby="name-error">
+            <p class="error" id="name-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="email">Email address <span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" required aria-required="true" aria-describedby="email-hint email-error">
+            <p class="hint" id="email-hint">For example: name@example.com</p>
+            <p class="error" id="email-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+              <option value="general">General enquiry</option>
+              <option value="project">New project</option>
+              <option value="audit">Accessibility audit</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="message">Message <span aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" rows="6" required aria-required="true" aria-describedby="message-error"></textarea>
+            <p class="error" id="message-error" hidden></p>
+          </div>
+
+          <button type="submit" class="btn">Send message</button>
+        </form>
+      </section>
+
+      <aside aria-labelledby="direct-heading" class="callout">
+        <h2 id="direct-heading">Prefer email?</h2>
+        <p>Write to <a href="mailto:alex@example.com">alex@example.com</a>.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <nav aria-label="Footer navigation">
+        <ul class="nav-list">
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p><small>&copy; 2026 Alex Morgan. All rights reserved.</small></p>
+    </div>
+  </footer>
+</body>
+</html>
